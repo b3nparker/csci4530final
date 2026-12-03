@@ -1,0 +1,178 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+    Help Height: 0
+    Tree Height: 600
+  - Class: rviz_common/Time
+    Name: Time
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Enabled: true
+      Cell Size: 1
+      Plane Cell Count: 20
+      Reference Frame: <Fixed Frame>
+    - Class: rviz_default_plugins/Map
+      Name: Merged map (/map)
+      Enabled: true
+      Alpha: 0.8
+      Color Scheme: map
+      Draw Behind: true
+      Topic:
+        Value: /map
+        Depth: 1
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+    - Class: rviz_default_plugins/Map
+      Name: Camera coverage
+      Enabled: true
+      Alpha: 0.25
+      Color Scheme: costmap
+      Draw Behind: false
+      Topic:
+        Value: /camera_coverage
+        Depth: 1
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+    - Class: rviz_default_plugins/RobotModel
+      Name: tb3_0
+      Enabled: true
+      Description Source: Topic
+      Description Topic:
+        Value: /tb3_0/robot_description
+        Depth: 1
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+      TF Prefix: tb3_0
+    - Class: rviz_default_plugins/RobotModel
+      Name: tb3_1
+      Enabled: true
+      Description Source: Topic
+      Description Topic:
+        Value: /tb3_1/robot_description
+        Depth: 1
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+      TF Prefix: tb3_1
+    - Class: rviz_default_plugins/LaserScan
+      Name: tb3_0 scan
+      Enabled: true
+      Color Transformer: FlatColor
+      Color: 255; 140; 0
+      Size (m): 0.04
+      Style: Points
+      Topic:
+        Value: /tb3_0/scan
+        Depth: 5
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Best Effort
+    - Class: rviz_default_plugins/LaserScan
+      Name: tb3_1 scan
+      Enabled: true
+      Color Transformer: FlatColor
+      Color: 0; 170; 0
+      Size (m): 0.04
+      Style: Points
+      Topic:
+        Value: /tb3_1/scan
+        Depth: 5
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Best Effort
+    - Class: rviz_default_plugins/Path
+      Name: tb3_0 plan
+      Enabled: true
+      Color: 255; 140; 0
+      Topic:
+        Value: /tb3_0/plan
+        Depth: 1
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+    - Class: rviz_default_plugins/Path
+      Name: tb3_1 plan
+      Enabled: true
+      Color: 0; 170; 0
+      Topic:
+        Value: /tb3_1/plan
+        Depth: 1
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+    - Class: rviz_default_plugins/MarkerArray
+      Name: tb3_0 explore
+      Enabled: true
+      Topic:
+        Value: /tb3_0/explore/markers
+        Depth: 1
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+    - Class: rviz_default_plugins/MarkerArray
+      Name: tb3_1 explore
+      Enabled: true
+      Topic:
+        Value: /tb3_1/explore/markers
+        Depth: 1
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Victim (ground truth, 2 m)
+      Enabled: true
+      Topic:
+        Value: /mission/markers
+        Depth: 1
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+    - Class: rviz_default_plugins/Marker
+      Name: tb3_0 detection
+      Enabled: true
+      Topic:
+        Value: /tb3_0/person_marker
+        Depth: 5
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+    - Class: rviz_default_plugins/Marker
+      Name: tb3_1 detection
+      Enabled: true
+      Topic:
+        Value: /tb3_1/person_marker
+        Depth: 5
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+  Enabled: true
+  Global Options:
+    Background Color: 48; 48; 48
+    Fixed Frame: map
+    Frame Rate: 15
+  Name: root
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Measure
+  Value: true
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Name: Current View
+      Scale: 45
+      X: 0
+      Y: 0
+      Angle: 0
+      Target Frame: <Fixed Frame>
+      Value: TopDownOrtho (rviz_default_plugins)
+    Saved: ~
+Window Geometry:
+  Height: 900
+  Width: 1400
